@@ -177,9 +177,9 @@ pip install nltk textblob roboflow ultralytics
 
 ## 👤 Author
 
-**[Your Name]**  
-📧 your.email@example.com  
-🔗 [LinkedIn](https://linkedin.com) | [GitHub](https://github.com)
+Theja Bodeppagri  
+📧 tejabodeppagari@gmail.com  
+🔗 [LinkedIn](https://www.linkedin.com/in/theja-bodeppagari-b22590255/) | [GitHub](https://github.com/Thejabodeppagari)
 
 ---
 
